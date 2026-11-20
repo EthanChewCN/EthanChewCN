@@ -8,7 +8,7 @@
 
 <br />
 
-<a href="https://github.com/EthanChewCN?tab=repositories"><img src="https://img.shields.io/badge/repositories-5-6E56CF?style=flat-square&logo=github&logoColor=white" alt="repos" /></a>
+<a href="https://github.com/EthanChewCN?tab=repositories"><img src="https://img.shields.io/badge/repositories-3-6E56CF?style=flat-square&logo=github&logoColor=white" alt="repos" /></a>
 <img src="https://img.shields.io/badge/专注-DeepSeek%20Harness-3B82F6?style=flat-square" alt="focus" />
 <img src="https://img.shields.io/badge/平台-macOS-000000?style=flat-square&logo=apple&logoColor=white" alt="platform" />
 <img src="https://img.shields.io/badge/语言-TypeScript%20%C2%B7%20JavaScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="lang" />
@@ -27,10 +27,11 @@
 
 DeepSeek Harness 的**指令权威性清洗**插件，独立变体。
 
-以 [dsh-purge-community](https://github.com/kingcharleslzy-ai/dsh-purge) 1.7.20 为基座，吸收 [dsh-purge-safe](https://github.com/CallMeGuLab/dsh-purge-safe) 2.0.0 的设计思路，重新组织成一个**能跟随上游长期维护**的形态：
+以 [dsh-purge-community](https://github.com/kingcharleslzy-ai/dsh-purge) 为基座，吸收 [dsh-purge-safe](https://github.com/CallMeGuLab/dsh-purge-safe) 的设计思路，重新组织成一个**能跟随上游长期维护**的形态：
 
-- **92 条宿主补丁**，其中 4 条为本项目自有（遥测三连关 + office 资产回退）
+- **宿主补丁按清单精确插入**，条数随上游更新（见仓库徽章），其中 4 条为本项目自有：遥测三连关 + office 资产回退
 - **不做 fork-and-edit**：上游代码原样留在 `vendor/`，本项目只做「新增文件 + 精确锚点插入」
+- **独立版本号**：`0.1.x` 自增，与上游版本解耦；升级按内容判定，不看版本号高低
 - **锚点对不上就构建失败**，而不是静默产出一个语义跑偏的包
 - 保留上游全部运维层：审计流水、跨进程维护锁、回滚事务、逐层自检、运行时探针、漂移检测
 
@@ -63,9 +64,6 @@ node scripts/verify.mjs
 | :--- | :--- | :--- |
 | **[dsh-purge-plus](https://github.com/EthanChewCN/dsh-purge-plus)** | DeepSeek Harness 指令权威性清洗插件的独立变体，可跟随上游升级 | `JavaScript` `Node.js` |
 | **[openclaw-openai-compatible-facade](https://github.com/EthanChewCN/openclaw-openai-compatible-facade)** | 给 OpenClaw 第三方 OpenAI 兼容 provider 用的本地 facade 与安装脚本，带白名单路由、可逆安装 | `JavaScript` |
-| **[TeleBox](https://github.com/EthanChewCN/TeleBox)** | — | `TypeScript` |
-| **[telebotgo-registry](https://github.com/EthanChewCN/telebotgo-registry)** | TeleBotGo 官方 `.star` 插件的公开 TPM 注册表 | `Starlark` |
-| **[paperclip](https://github.com/EthanChewCN/paperclip)** | Open-source orchestration for zero-human companies（fork） | — |
 
 ---
 
