@@ -63,7 +63,6 @@ node scripts/verify.mjs
 | 项目 | 是什么 | 技术 |
 | :--- | :--- | :--- |
 | **[dsh-purge-plus](https://github.com/EthanChewCN/dsh-purge-plus)** | DeepSeek Harness 指令权威性清洗插件的独立变体，可跟随上游升级 | `JavaScript` `Node.js` |
-| **[openclaw-openai-compatible-facade](https://github.com/EthanChewCN/openclaw-openai-compatible-facade)** | 给 OpenClaw 第三方 OpenAI 兼容 provider 用的本地 facade 与安装脚本，带白名单路由、可逆安装 | `JavaScript` |
 
 ---
 
